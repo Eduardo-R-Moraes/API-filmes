@@ -1,0 +1,9 @@
+@url = https://upgraded-lamp-pj7jp9gg46rxf9pp4-8080.app.github.dev/usuarios
+
+POST {{url}}
+Content-Type: application/json
+
+{
+    "nomeDeUsuario": "outro",
+    "senha": "root"
+}

@@ -7,5 +7,6 @@
         "**/.svn": false,
         "**/*.crswap": false,
         "**/Thumbs.db": false
-    }
+    },
+    "java.compile.nullAnalysis.mode": "automatic"
 }
