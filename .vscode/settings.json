@@ -1,12 +1,11 @@
 {
     "java.server.launchMode": "Standard",
     "files.exclude": {
-        ".devcontainer": true,
-        ".github": true,
-        ".gradle": true,
-        ".vscode": true,
-        ".gitignore": true,
-        ".gitpod.yml": true,
-        "build": true,
+        "**/.DS_Store": false,
+        "**/.git": false,
+        "**/.hg": false,
+        "**/.svn": false,
+        "**/*.crswap": false,
+        "**/Thumbs.db": false
     }
 }

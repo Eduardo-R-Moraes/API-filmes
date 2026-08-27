@@ -1,5 +1,11 @@
 FROM mcr.microsoft.com/devcontainers/java:1-21-bullseye
 
+# Yarn's apt repo in this base image has a stale signing key, which makes
+# `apt-get update` exit 100 and breaks feature installs. We don't use Yarn.
+RUN rm -f /etc/apt/sources.list.d/yarn.list \
+    && apt-get update \
+    && rm -rf /var/lib/apt/lists/*
+
 ARG INSTALL_MAVEN="false"
 ARG MAVEN_VERSION=""
 
